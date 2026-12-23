@@ -1,0 +1,26 @@
+{
+  "name": "疯狂烧烤摊",
+  "short_name": "疯狂烧烤摊",
+  "lang": "zh-CN",
+  "description": "在 12 个烤盘间移动烤串，挑战 20 关。",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1a35",
+  "theme_color": "#112647",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
