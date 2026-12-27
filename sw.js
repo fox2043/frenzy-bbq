@@ -1,4 +1,4 @@
-const PREFIX='frenzy-bbq-site-',VERSION=PREFIX+'8413642f78e3';
+const PREFIX='frenzy-bbq-site-',VERSION=PREFIX+'6872cd5e5959';
 const home=new URL('./',self.registration.scope).href;
 const files=['./','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./install/'];
 const isHome=url=>url===home||url===home+'index.html';
@@ -6,7 +6,7 @@ async function game(cache){
   const hit=await cache.match(home);
   if(hit)return hit;
   try{
-    const r=await fetch(home,{cache:'force-cache'});
+    const r=await fetch(home,{cache:self.registration.active&&self.registration.installing?'no-cache':'force-cache'});
     if(!r.ok||!r.headers.get('content-type')?.includes('text/html'))throw Error('Game not available');
     await cache.put(home,r.clone());
     return r;
