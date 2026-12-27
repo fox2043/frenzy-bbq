@@ -10,6 +10,16 @@
 <section><h2>iPad 安装</h2><p>在 Safari 里打开游戏，用分享菜单安装到主屏幕。</p>
 <a class="go" href="../">打开游戏</a>
 <ol><li>进入游戏首页，点 Safari 的「分享」。</li><li>选「添加到主屏幕」。找不到时先点「查看更多」。</li><li>如果有「作为网页 App 打开」选项，请开启，再点「添加」。</li><li>从主屏幕启动一次，联网等到首页底部显示「离线就绪」。</li></ol>
-<details><summary>也可以用 iPad 描述文件安装</summary><p><a href="../BBQ-iPad.mobileconfig">下载 BBQ-iPad.mobileconfig</a>，然后打开「设置」→「已下载描述文件」。该文件未签名，仅包含一个指向本游戏的可移除网页图标。若浏览器仅下载文件或没有安装提示，可直接用上面的 Safari 方式，无需安装描述文件。</p></details>
+<details id="profile"><summary>也可以用 iPad 描述文件安装</summary>
+<p>这个未签名的描述文件只添加一个可移除的游戏图标。两种安装方式任选其一即可。</p>
+<a class="go" href="../BBQ-iPad.mobileconfig">下载 iPad 描述文件</a>
+<p>看到下载提示后，打开「设置」→「已下载描述文件」，核对游戏名称和网址后安装。如果只下载了文件，没有弹出安装提示，请用上方 Safari 方式。</p>
+<small>图标指向 https://fox2043.github.io/frenzy-bbq/</small>
+</details>
+<script>
+if('serviceWorker' in navigator){
+ navigator.serviceWorker.register('../sw.js',{scope:'../',updateViaCache:'none'}).catch(()=>{});
+}
+</script>
 </section><section><h2>Windows 安装</h2><a class="go" href="https://github.com/fox2043/frenzy-bbq/releases/latest/download/BBQ-Windows-Setup.exe">下载 Windows 安装包</a><p>运行安装包，在桌面或开始菜单打开游戏。安装包未签名，使用本机浏览器运行离线游戏。</p><small>通关进度保存在当前设备和浏览器中，网页版与安装版可能分别存档。</small></section>
 <footer><a href="../">返回游戏</a>　·　<a href="https://support.apple.com/zh-cn/guide/ipad/ipad8f1f7a29/ipados">Apple 安装指引</a></footer></main></html>
